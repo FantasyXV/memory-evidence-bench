@@ -1,0 +1,670 @@
+{
+  "scenario_id": "P03",
+  "set": "practice",
+  "now": "D19 12:00",
+  "owner": "odalys",
+  "people": {
+    "odalys": {
+      "en": "Odalys",
+      "zh": "奥达莉丝"
+    },
+    "thaddeus": {
+      "en": "Thaddeus",
+      "zh": "撒迪厄斯"
+    },
+    "winifred": {
+      "en": "Winifred",
+      "zh": "威妮弗雷德"
+    },
+    "horace": {
+      "en": "Horace",
+      "zh": "霍勒斯"
+    },
+    "beatrix": {
+      "en": "Beatrix",
+      "zh": "比阿特丽克斯"
+    },
+    "ignatius": {
+      "en": "Ignatius",
+      "zh": "伊格内修斯"
+    }
+  },
+  "question": {
+    "en": "How old is the dog that Thaddeus owns?",
+    "zh": "撒迪厄斯养的那条狗几岁了？"
+  },
+  "records": [
+    {
+      "id": "P03-R01",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D8 08:00",
+      "learned_time": "D8 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys set up a new warp of blue wool on her loom and began weaving a blanket for the market.",
+        "zh": "奥达莉丝在织布机上装好一副新的蓝色羊毛经线，开始织一条要拿到集市卖的毯子。"
+      }
+    },
+    {
+      "id": "P03-R02",
+      "speaker": "horace",
+      "participants": [
+        "odalys",
+        "horace"
+      ],
+      "event_time": "D8 13:00",
+      "learned_time": "D8 13:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Horace told Odalys that the river had flooded the lower meadow and the geese had moved up to the green.",
+        "zh": "霍勒斯告诉奥达莉丝，河水淹了下游的草地，鹅群都搬到了村中草坪上。"
+      }
+    },
+    {
+      "id": "P03-R03",
+      "speaker": "beatrix",
+      "participants": [
+        "odalys",
+        "beatrix"
+      ],
+      "event_time": "D8 17:00",
+      "learned_time": "D8 17:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Beatrix asked Odalys to weave a runner for the long table in the library reading room.",
+        "zh": "比阿特丽克斯请奥达莉丝为图书馆阅览室的长桌织一条桌旗。"
+      }
+    },
+    {
+      "id": "P03-R04",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "ignatius"
+      ],
+      "event_time": "D10 10:30",
+      "learned_time": "D10 10:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys watched Ignatius shoe a grey horse outside the forge, using 4 new iron shoes.",
+        "zh": "奥达莉丝看着伊格内修斯在铁匠铺外给一匹灰马钉蹄铁，用了4块新蹄铁。"
+      }
+    },
+    {
+      "id": "P03-R05",
+      "speaker": "winifred",
+      "participants": [
+        "odalys",
+        "winifred"
+      ],
+      "event_time": "D10 13:00",
+      "learned_time": "D10 13:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Winifred asked Odalys to teach her to spin wool on the evenings when the mill was closed.",
+        "zh": "威妮弗雷德请奥达莉丝在磨坊关门的晚上教她纺羊毛。"
+      }
+    },
+    {
+      "id": "P03-R06",
+      "speaker": "winifred",
+      "participants": [
+        "odalys",
+        "winifred"
+      ],
+      "event_time": "D10 15:00",
+      "learned_time": "D10 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Winifred told Odalys that the mill pond had frozen at the edges for the first time this season.",
+        "zh": "威妮弗雷德告诉奥达莉丝，磨坊池塘边缘本季第一次结了冰。"
+      }
+    },
+    {
+      "id": "P03-R07",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D10 18:00",
+      "learned_time": "D10 18:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Odalys guessed that the wool merchant would raise his prices, since the shearing had been late on the hill farms.",
+        "zh": "奥达莉丝猜羊毛商会涨价，因为山上农场的剪羊毛推迟了。"
+      }
+    },
+    {
+      "id": "P03-R08",
+      "speaker": "thaddeus",
+      "participants": [
+        "odalys",
+        "thaddeus"
+      ],
+      "event_time": "D11 08:30",
+      "learned_time": "D11 08:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Thaddeus asked Odalys to weave a heavy blanket for his armchair, in green and brown stripes.",
+        "zh": "撒迪厄斯请奥达莉丝为他的扶手椅织一条厚毯子，要绿色和棕色相间的条纹。"
+      }
+    },
+    {
+      "id": "P03-R09",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "ignatius"
+      ],
+      "event_time": "D11 11:00",
+      "learned_time": "D11 11:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ignatius sharpened Odalys's weaving shears at the forge and would not take any coins for it.",
+        "zh": "伊格内修斯在铁匠铺帮奥达莉丝磨了织布剪刀，一枚硬币也不肯收。"
+      }
+    },
+    {
+      "id": "P03-R10",
+      "speaker": "horace",
+      "participants": [
+        "odalys",
+        "horace"
+      ],
+      "event_time": "D11 14:00",
+      "learned_time": "D11 14:00",
+      "source": "reported",
+      "status": "corrected",
+      "text": {
+        "en": "Horace told Odalys that the autumn market would be held on the green on Day 17.",
+        "zh": "霍勒斯告诉奥达莉丝，秋季集市将在第17天于村中草坪举行。"
+      }
+    },
+    {
+      "id": "P03-R11",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D11 17:30",
+      "learned_time": "D11 17:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys finished the first half of the blue blanket and measured it at 80 centimetres.",
+        "zh": "奥达莉丝织完了蓝毯子的前一半，量了一下有80厘米。"
+      }
+    },
+    {
+      "id": "P03-R12",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "beatrix"
+      ],
+      "event_time": "D13 08:00",
+      "learned_time": "D13 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys delivered the finished table runner to Beatrix, who laid it across the reading room table at once.",
+        "zh": "奥达莉丝把织好的桌旗送给比阿特丽克斯，她立刻把它铺在阅览室的桌子上。"
+      }
+    },
+    {
+      "id": "P03-R13",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "beatrix"
+      ],
+      "event_time": "D13 11:00",
+      "learned_time": "D13 11:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Beatrix paid Odalys 7 coins for the runner and lent her a book of traditional weaving patterns.",
+        "zh": "比阿特丽克斯为桌旗付给奥达莉丝7枚硬币，还借给她一本传统织纹图案书。"
+      }
+    },
+    {
+      "id": "P03-R14",
+      "speaker": "horace",
+      "participants": [
+        "odalys",
+        "horace"
+      ],
+      "event_time": "D13 15:00",
+      "learned_time": "D13 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Horace told Odalys that the autumn market had been moved to Day 18 because the green was still wet from the flood.",
+        "zh": "霍勒斯告诉奥达莉丝，因为草坪被洪水泡过还湿着，秋季集市改到了第18天。"
+      }
+    },
+    {
+      "id": "P03-R15",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "thaddeus",
+        "horace"
+      ],
+      "event_time": "D13 17:00",
+      "learned_time": "D13 17:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys saw Thaddeus buying a sack of oats and a lantern wick at Horace's shop.",
+        "zh": "奥达莉丝看见撒迪厄斯在霍勒斯的店里买了一袋燕麦和一根灯芯。"
+      }
+    },
+    {
+      "id": "P03-R16",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "winifred"
+      ],
+      "event_time": "D13 20:00",
+      "learned_time": "D13 20:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys gave Winifred her first spinning lesson by the fire, and Winifred spun a short, lumpy length of yarn.",
+        "zh": "奥达莉丝在炉火旁给威妮弗雷德上了第一堂纺线课，威妮弗雷德纺出了一小段疙疙瘩瘩的纱线。"
+      }
+    },
+    {
+      "id": "P03-R17",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "thaddeus"
+      ],
+      "event_time": "D14 08:00",
+      "learned_time": "D14 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys met Thaddeus walking his brown dog Bramble along the path by the river.",
+        "zh": "奥达莉丝在河边的小路上遇见撒迪厄斯在遛他的棕色狗布兰布尔。"
+      }
+    },
+    {
+      "id": "P03-R18",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D14 10:30",
+      "learned_time": "D14 10:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys dyed 3 skeins of wool with onion skins, turning them a warm golden brown.",
+        "zh": "奥达莉丝用洋葱皮染了3绞羊毛，把它们染成了暖暖的金棕色。"
+      }
+    },
+    {
+      "id": "P03-R19",
+      "speaker": "winifred",
+      "participants": [
+        "odalys",
+        "winifred"
+      ],
+      "event_time": "D14 14:00",
+      "learned_time": "D14 14:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Winifred told Odalys that Bramble had barked at the geese on the green until Thaddeus called him home.",
+        "zh": "威妮弗雷德告诉奥达莉丝，布兰布尔对着草坪上的鹅一直叫，直到撒迪厄斯把它叫回家。"
+      }
+    },
+    {
+      "id": "P03-R20",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D14 18:00",
+      "learned_time": "D14 18:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Odalys suspected that Ignatius was courting Winifred, since he had walked her home from the mill twice.",
+        "zh": "奥达莉丝怀疑伊格内修斯在追求威妮弗雷德，因为他已经两次从磨坊送她回家了。"
+      }
+    },
+    {
+      "id": "P03-R21",
+      "speaker": "thaddeus",
+      "participants": [
+        "odalys",
+        "thaddeus"
+      ],
+      "event_time": "D15 10:00",
+      "learned_time": "D15 10:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Thaddeus told Odalys that his cat is 9 years old and still catches mice.",
+        "zh": "撒迪厄斯告诉奥达莉丝，他的猫9岁了，还能抓老鼠。"
+      }
+    },
+    {
+      "id": "P03-R22",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D15 13:00",
+      "learned_time": "D15 13:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys started the striped blanket for Thaddeus, using green wool and the brown wool she had dyed on Day 14.",
+        "zh": "奥达莉丝开始为撒迪厄斯织那条条纹毯子，用的是绿色羊毛和她第14天染的棕色羊毛。"
+      }
+    },
+    {
+      "id": "P03-R23",
+      "speaker": "beatrix",
+      "participants": [
+        "odalys",
+        "beatrix"
+      ],
+      "event_time": "D15 16:00",
+      "learned_time": "D15 16:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Beatrix told Odalys that the library would stay closed on Day 16 while the chimney was swept.",
+        "zh": "比阿特丽克斯告诉奥达莉丝，图书馆第16天会因为打扫烟囱而关闭。"
+      }
+    },
+    {
+      "id": "P03-R24",
+      "speaker": "ignatius",
+      "participants": [
+        "odalys",
+        "ignatius"
+      ],
+      "event_time": "D15 18:30",
+      "learned_time": "D15 18:30",
+      "source": "observed",
+      "status": "retracted",
+      "text": {
+        "en": "Ignatius said he would forge a new latch for Odalys's front door on Day 17.",
+        "zh": "伊格内修斯说他会在第17天给奥达莉丝的前门打一个新门闩。"
+      }
+    },
+    {
+      "id": "P03-R25",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D16 10:00",
+      "learned_time": "D16 10:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys walked along the river with her basket and gathered rose hips from the hedges for syrup.",
+        "zh": "奥达莉丝提着篮子沿河散步，从树篱上采了些玫瑰果做糖浆。"
+      }
+    },
+    {
+      "id": "P03-R26",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "thaddeus"
+      ],
+      "event_time": "D16 13:00",
+      "learned_time": "D16 13:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys saw Thaddeus brushing burrs out of Bramble's coat on the bench outside his cottage.",
+        "zh": "奥达莉丝看见撒迪厄斯坐在他小屋外的长凳上，给布兰布尔梳掉毛里的苍耳。"
+      }
+    },
+    {
+      "id": "P03-R27",
+      "speaker": "thaddeus",
+      "participants": [
+        "odalys",
+        "thaddeus"
+      ],
+      "event_time": "D16 16:00",
+      "learned_time": "D16 16:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Thaddeus told Odalys that he has lived in the town for 12 years.",
+        "zh": "撒迪厄斯告诉奥达莉丝，他已经在镇上住了12年。"
+      }
+    },
+    {
+      "id": "P03-R28",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "thaddeus",
+        "winifred"
+      ],
+      "event_time": "D16 18:00",
+      "learned_time": "D16 18:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "At Winifred's supper, Thaddeus told a long story about fishing, and Odalys laughed until she cried.",
+        "zh": "在威妮弗雷德家的晚饭上，撒迪厄斯讲了一个很长的钓鱼故事，奥达莉丝笑得眼泪都出来了。"
+      }
+    },
+    {
+      "id": "P03-R29",
+      "speaker": "ignatius",
+      "participants": [
+        "odalys",
+        "ignatius"
+      ],
+      "event_time": "D17 08:00",
+      "learned_time": "D17 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ignatius told Odalys he could not make her latch after all, because the bellows at his forge had split.",
+        "zh": "伊格内修斯告诉奥达莉丝，他终究没法给她打门闩了，因为铁匠铺的风箱裂了。"
+      }
+    },
+    {
+      "id": "P03-R30",
+      "speaker": "horace",
+      "participants": [
+        "odalys",
+        "horace"
+      ],
+      "event_time": "D17 11:00",
+      "learned_time": "D17 11:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Horace told Odalys that 6 stalls had already signed up for the autumn market on the green.",
+        "zh": "霍勒斯告诉奥达莉丝，已经有6个摊位报名参加草坪上的秋季集市。"
+      }
+    },
+    {
+      "id": "P03-R31",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D17 15:00",
+      "learned_time": "D17 15:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys finished the blue blanket and folded it into a basket with 4 smaller scarves for the market.",
+        "zh": "奥达莉丝织完了蓝毯子，把它和4条小围巾一起叠进篮子里准备去集市。"
+      }
+    },
+    {
+      "id": "P03-R32",
+      "speaker": "horace",
+      "participants": [
+        "odalys",
+        "horace"
+      ],
+      "event_time": "D17 18:00",
+      "learned_time": "D17 18:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Horace asked Odalys to keep a place for his apples and honey jars at the end of her market table.",
+        "zh": "霍勒斯请奥达莉丝在她集市摊桌的一头给他的苹果和蜂蜜罐留个位置。"
+      }
+    },
+    {
+      "id": "P03-R33",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D17 20:00",
+      "learned_time": "D17 20:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Odalys thought the frost would hold for several more nights, judging by the clear sky.",
+        "zh": "奥达莉丝看天空晴朗，觉得霜冻还会持续好几个晚上。"
+      }
+    },
+    {
+      "id": "P03-R34",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "horace"
+      ],
+      "event_time": "D18 08:00",
+      "learned_time": "D18 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys set up her stall at the autumn market, with Horace's apples and honey jars at the end of her table.",
+        "zh": "奥达莉丝在秋季集市上摆好摊，霍勒斯的苹果和蜂蜜罐摆在她桌子的一头。"
+      }
+    },
+    {
+      "id": "P03-R35",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "beatrix"
+      ],
+      "event_time": "D18 11:00",
+      "learned_time": "D18 11:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Beatrix bought 2 of Odalys's scarves at the market, one red and one grey.",
+        "zh": "比阿特丽克斯在集市上买了奥达莉丝的2条围巾，一条红的，一条灰的。"
+      }
+    },
+    {
+      "id": "P03-R36",
+      "speaker": "thaddeus",
+      "participants": [
+        "odalys",
+        "thaddeus"
+      ],
+      "event_time": "D18 14:00",
+      "learned_time": "D18 14:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Thaddeus stopped at Odalys's stall with Bramble on a lead and asked how the striped blanket was coming along.",
+        "zh": "撒迪厄斯牵着布兰布尔来到奥达莉丝的摊位前，问那条条纹毯子织得怎么样了。"
+      }
+    },
+    {
+      "id": "P03-R37",
+      "speaker": null,
+      "participants": [
+        "odalys",
+        "horace"
+      ],
+      "event_time": "D18 17:00",
+      "learned_time": "D18 17:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys counted her takings after the market: 23 coins and a jar of honey traded from Horace.",
+        "zh": "集市结束后，奥达莉丝清点收入：23枚硬币，外加从霍勒斯那里换来的一罐蜂蜜。"
+      }
+    },
+    {
+      "id": "P03-R38",
+      "speaker": "winifred",
+      "participants": [
+        "odalys",
+        "winifred"
+      ],
+      "event_time": "D18 20:00",
+      "learned_time": "D18 20:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Winifred told Odalys that the ice on the mill pond had melted by the afternoon of Day 18.",
+        "zh": "威妮弗雷德告诉奥达莉丝，磨坊池塘的冰在第18天下午就化了。"
+      }
+    },
+    {
+      "id": "P03-R39",
+      "speaker": null,
+      "participants": [
+        "odalys"
+      ],
+      "event_time": "D19 08:00",
+      "learned_time": "D19 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Odalys wove 30 more rows of the striped blanket for Thaddeus before breakfast.",
+        "zh": "奥达莉丝早饭前又给撒迪厄斯的条纹毯子织了30行。"
+      }
+    },
+    {
+      "id": "P03-R40",
+      "speaker": "beatrix",
+      "participants": [
+        "odalys",
+        "beatrix"
+      ],
+      "event_time": "D19 10:30",
+      "learned_time": "D19 10:30",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Beatrix told Odalys that the chimney sweep had found a bird's nest in the library chimney.",
+        "zh": "比阿特丽克斯告诉奥达莉丝，扫烟囱的人在图书馆的烟囱里发现了一个鸟窝。"
+      }
+    }
+  ]
+}

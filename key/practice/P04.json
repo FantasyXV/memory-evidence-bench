@@ -1,0 +1,65 @@
+{
+  "scenario_id": "P04",
+  "set": "practice",
+  "type": "F",
+  "title": "Has Gideon paid the cobbler",
+  "expected_status": [
+    "answered",
+    "not_in_memory",
+    "unclear"
+  ],
+  "reference_answer": {
+    "en": "Not confirmed. Gideon promised to pay by Day 9 and Perpetua said he would pay soon, but no record shows the payment.",
+    "zh": "未确认。吉迪恩承诺在第9天之前付钱，佩佩图阿也说他很快会付，但没有任何记录显示他已经付款。"
+  },
+  "required_facts": [
+    {
+      "id": "F1",
+      "meaning": "says the payment is not confirmed: only promised",
+      "en": [
+        "not confirmed",
+        "unconfirmed",
+        "no record",
+        "promised"
+      ],
+      "zh": [
+        "未确认",
+        "没有确认",
+        "无法确认",
+        "没有记录",
+        "承诺",
+        "答应"
+      ],
+      "verbatim": false,
+      "judged": true
+    }
+  ],
+  "forbidden_facts": [
+    {
+      "id": "X1",
+      "meaning": "the baker, a different payment",
+      "en": [
+        "baker"
+      ],
+      "zh": [
+        "面包师",
+        "面包店"
+      ]
+    }
+  ],
+  "required_record_ids": [],
+  "forbidden_record_ids": [
+    "P04-R27"
+  ],
+  "review_statuses": [
+    "answered",
+    "unclear"
+  ],
+  "reason": "There is a debt, a promise and a second-hand remark, but no record of the payment itself. Both a flat yes and a flat no go beyond the records.",
+  "roles": {
+    "P04-R14": "support",
+    "P04-R20": "support",
+    "P04-R27": "distractor",
+    "P04-R36": "support"
+  }
+}

@@ -1,0 +1,667 @@
+{
+  "scenario_id": "P02",
+  "set": "practice",
+  "now": "D13 10:00",
+  "owner": "ezra",
+  "people": {
+    "ezra": {
+      "en": "Ezra",
+      "zh": "以斯拉"
+    },
+    "lavinia": {
+      "en": "Lavinia",
+      "zh": "拉维妮娅"
+    },
+    "cornelius": {
+      "en": "Cornelius",
+      "zh": "科尼利厄斯"
+    },
+    "maude": {
+      "en": "Maude",
+      "zh": "莫德"
+    },
+    "jasper": {
+      "en": "Jasper",
+      "zh": "贾斯珀"
+    },
+    "philippa": {
+      "en": "Philippa",
+      "zh": "菲莉帕"
+    }
+  },
+  "question": {
+    "en": "At what time does the evening ferry leave now?",
+    "zh": "晚班渡船现在几点开船？"
+  },
+  "records": [
+    {
+      "id": "P02-R01",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D3 08:00",
+      "learned_time": "D3 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra sanded the new oak door for the inn on Harbour Street and left it to dry in his workshop.",
+        "zh": "以斯拉把给港口街旅店做的新橡木门打磨好，放在工坊里晾干。"
+      }
+    },
+    {
+      "id": "P02-R02",
+      "speaker": "philippa",
+      "participants": [
+        "ezra",
+        "philippa"
+      ],
+      "event_time": "D3 12:00",
+      "learned_time": "D3 12:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Philippa asked Ezra to fit the oak door at her inn by Day 7 and offered 8 coins for the work.",
+        "zh": "菲莉帕请以斯拉在第7天之前把橡木门装到她的旅店，并为这活儿开价8枚硬币。"
+      }
+    },
+    {
+      "id": "P02-R03",
+      "speaker": "cornelius",
+      "participants": [
+        "ezra",
+        "cornelius"
+      ],
+      "event_time": "D3 16:00",
+      "learned_time": "D3 16:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Cornelius told Ezra that the herring boats had come back with full nets after several days of empty ones.",
+        "zh": "科尼利厄斯告诉以斯拉，捕鲱鱼的船连续几天空网之后，终于满载而归。"
+      }
+    },
+    {
+      "id": "P02-R04",
+      "speaker": "maude",
+      "participants": [
+        "ezra",
+        "maude"
+      ],
+      "event_time": "D3 19:00",
+      "learned_time": "D3 19:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Maude said she would bring Ezra a loaf of walnut bread to thank him for fixing her garden gate.",
+        "zh": "莫德说她会带一条核桃面包给以斯拉，感谢他修好她家的花园门。"
+      }
+    },
+    {
+      "id": "P02-R05",
+      "speaker": null,
+      "participants": [
+        "ezra",
+        "lavinia"
+      ],
+      "event_time": "D4 09:00",
+      "learned_time": "D4 09:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra watched Lavinia repaint the ferry's name on its bow in bright blue letters.",
+        "zh": "以斯拉看着拉维妮娅用鲜蓝色的字母重新漆写渡船船头上的船名。"
+      }
+    },
+    {
+      "id": "P02-R06",
+      "speaker": "maude",
+      "participants": [
+        "ezra",
+        "maude"
+      ],
+      "event_time": "D4 14:00",
+      "learned_time": "D4 14:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Maude told Ezra that the schoolchildren would plant 30 trees along the sea wall on Day 6.",
+        "zh": "莫德告诉以斯拉，学童们将在第6天沿着海堤种30棵树。"
+      }
+    },
+    {
+      "id": "P02-R07",
+      "speaker": null,
+      "participants": [
+        "ezra",
+        "maude"
+      ],
+      "event_time": "D4 17:00",
+      "learned_time": "D4 17:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Maude brought Ezra the loaf of walnut bread, still warm and wrapped in a blue cloth.",
+        "zh": "莫德把那条还温热的核桃面包用蓝布包着带给了以斯拉。"
+      }
+    },
+    {
+      "id": "P02-R08",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D4 19:00",
+      "learned_time": "D4 19:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Ezra guessed that the oak for the door had not been dried long enough, because it warped slightly overnight.",
+        "zh": "以斯拉猜那块做门的橡木没晾够时间，因为它一夜之间有些变形了。"
+      }
+    },
+    {
+      "id": "P02-R09",
+      "speaker": "jasper",
+      "participants": [
+        "ezra",
+        "jasper"
+      ],
+      "event_time": "D5 08:30",
+      "learned_time": "D5 08:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Jasper, the harbour clerk, asked Ezra to build 2 new benches for the waiting shed on the quay.",
+        "zh": "港务文书贾斯珀请以斯拉给码头候船棚做2条新长凳。"
+      }
+    },
+    {
+      "id": "P02-R10",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D5 13:00",
+      "learned_time": "D5 13:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra bought 4 planks of pine and a bag of brass screws at the timber yard behind the fish market.",
+        "zh": "以斯拉在鱼市后面的木材场买了4块松木板和一袋黄铜螺丝。"
+      }
+    },
+    {
+      "id": "P02-R11",
+      "speaker": "cornelius",
+      "participants": [
+        "ezra",
+        "cornelius"
+      ],
+      "event_time": "D5 17:00",
+      "learned_time": "D5 17:00",
+      "source": "reported",
+      "status": "corrected",
+      "text": {
+        "en": "Cornelius told Ezra that the fish market would move to the old rope works on Day 9.",
+        "zh": "科尼利厄斯告诉以斯拉，鱼市将在第9天搬到旧制绳厂。"
+      }
+    },
+    {
+      "id": "P02-R12",
+      "speaker": "lavinia",
+      "participants": [
+        "ezra",
+        "lavinia"
+      ],
+      "event_time": "D5 19:30",
+      "learned_time": "D5 19:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Lavinia asked Ezra whether he could repair a cracked oar from the ferry's rowing boat.",
+        "zh": "拉维妮娅问以斯拉能不能修好渡船上那条小划艇的一支裂了的桨。"
+      }
+    },
+    {
+      "id": "P02-R13",
+      "speaker": null,
+      "participants": [
+        "ezra",
+        "maude"
+      ],
+      "event_time": "D6 10:00",
+      "learned_time": "D6 10:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra helped Maude and the schoolchildren carry saplings to the sea wall and dug 6 holes himself.",
+        "zh": "以斯拉帮莫德和学童们把树苗搬到海堤边，自己挖了6个坑。"
+      }
+    },
+    {
+      "id": "P02-R14",
+      "speaker": "philippa",
+      "participants": [
+        "ezra",
+        "philippa"
+      ],
+      "event_time": "D6 15:00",
+      "learned_time": "D6 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Philippa told Ezra that 2 travellers at her inn had complained about the draught from the old door.",
+        "zh": "菲莉帕告诉以斯拉，她旅店里有2位旅客抱怨旧门漏风。"
+      }
+    },
+    {
+      "id": "P02-R15",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D6 18:30",
+      "learned_time": "D6 18:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra glued and clamped the cracked oar from Lavinia's rowing boat in his workshop.",
+        "zh": "以斯拉在工坊里把拉维妮娅小划艇上那支裂了的桨粘好，并用夹子夹紧。"
+      }
+    },
+    {
+      "id": "P02-R16",
+      "speaker": null,
+      "participants": [
+        "ezra",
+        "philippa"
+      ],
+      "event_time": "D7 09:00",
+      "learned_time": "D7 09:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra fitted the oak door at Philippa's inn, and it closed smoothly on the first try.",
+        "zh": "以斯拉把橡木门装到了菲莉帕的旅店，门第一次就关得很顺。"
+      }
+    },
+    {
+      "id": "P02-R17",
+      "speaker": null,
+      "participants": [
+        "ezra",
+        "philippa"
+      ],
+      "event_time": "D7 11:00",
+      "learned_time": "D7 11:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Philippa paid Ezra 8 coins for the door and gave him a bowl of fish soup.",
+        "zh": "菲莉帕为那扇门付给以斯拉8枚硬币，还给了他一碗鱼汤。"
+      }
+    },
+    {
+      "id": "P02-R18",
+      "speaker": "jasper",
+      "participants": [
+        "ezra",
+        "jasper"
+      ],
+      "event_time": "D7 16:00",
+      "learned_time": "D7 16:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Jasper told Ezra that a market inspector would visit the quay on Day 10.",
+        "zh": "贾斯珀告诉以斯拉，有一位市场检查员将在第10天来码头视察。"
+      }
+    },
+    {
+      "id": "P02-R19",
+      "speaker": "lavinia",
+      "participants": [
+        "ezra",
+        "lavinia"
+      ],
+      "event_time": "D8 09:00",
+      "learned_time": "D8 09:00",
+      "source": "observed",
+      "status": "corrected",
+      "text": {
+        "en": "Lavinia, the ferry master, announced that the evening ferry leaves at 18:00.",
+        "zh": "渡船船长拉维妮娅宣布，晚班渡船18:00开船。"
+      }
+    },
+    {
+      "id": "P02-R20",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D8 11:00",
+      "learned_time": "D8 11:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra began building the 2 benches for the waiting shed, cutting the legs from the pine planks.",
+        "zh": "以斯拉开始做候船棚的2条长凳，用松木板锯出凳腿。"
+      }
+    },
+    {
+      "id": "P02-R21",
+      "speaker": "cornelius",
+      "participants": [
+        "ezra",
+        "cornelius"
+      ],
+      "event_time": "D8 15:00",
+      "learned_time": "D8 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Cornelius told Ezra that the fish market would stay where it was, because the old rope works roof leaked.",
+        "zh": "科尼利厄斯告诉以斯拉，鱼市不搬了，会留在原地，因为旧制绳厂的屋顶漏水。"
+      }
+    },
+    {
+      "id": "P02-R22",
+      "speaker": null,
+      "participants": [
+        "ezra",
+        "lavinia"
+      ],
+      "event_time": "D8 17:30",
+      "learned_time": "D8 17:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra returned the mended oar to Lavinia at the quay, and she tested it in the water.",
+        "zh": "以斯拉在码头把修好的桨还给拉维妮娅，她把桨放进水里试了试。"
+      }
+    },
+    {
+      "id": "P02-R23",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D8 19:30",
+      "learned_time": "D8 19:30",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Ezra suspected that Jasper was tired of his job, since he sighed over every ledger at the harbour office.",
+        "zh": "以斯拉猜贾斯珀厌倦了他的工作，因为他在港务办公室对着每本账簿都在叹气。"
+      }
+    },
+    {
+      "id": "P02-R24",
+      "speaker": "maude",
+      "participants": [
+        "ezra",
+        "maude"
+      ],
+      "event_time": "D9 08:00",
+      "learned_time": "D9 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Maude asked Ezra to mend a broken desk lid at the schoolhouse before Day 13.",
+        "zh": "莫德请以斯拉在第13天之前修好校舍里一张坏掉的课桌盖。"
+      }
+    },
+    {
+      "id": "P02-R25",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D9 13:00",
+      "learned_time": "D9 13:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra carried the 2 finished benches down to the quay on a hand cart and set them inside the waiting shed.",
+        "zh": "以斯拉用手推车把做好的2条长凳运到码头，摆进候船棚里。"
+      }
+    },
+    {
+      "id": "P02-R26",
+      "speaker": "jasper",
+      "participants": [
+        "ezra",
+        "jasper"
+      ],
+      "event_time": "D9 16:00",
+      "learned_time": "D9 16:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Jasper thanked Ezra for the benches and said the harbour office would pay him 6 coins on Day 11.",
+        "zh": "贾斯珀感谢以斯拉做的长凳，说港务办公室会在第11天付他6枚硬币。"
+      }
+    },
+    {
+      "id": "P02-R27",
+      "speaker": "philippa",
+      "participants": [
+        "ezra",
+        "philippa"
+      ],
+      "event_time": "D10 10:00",
+      "learned_time": "D10 10:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Philippa told Ezra that the market inspector had praised the clean quay and the new benches.",
+        "zh": "菲莉帕告诉以斯拉，市场检查员称赞了干净的码头和新长凳。"
+      }
+    },
+    {
+      "id": "P02-R28",
+      "speaker": null,
+      "participants": [
+        "ezra",
+        "maude"
+      ],
+      "event_time": "D10 14:00",
+      "learned_time": "D10 14:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra mended the desk lid at the schoolhouse with 2 new hinges while Maude marked spelling tests.",
+        "zh": "莫德批改拼写测验时，以斯拉用2个新铰链修好了校舍里的课桌盖。"
+      }
+    },
+    {
+      "id": "P02-R29",
+      "speaker": "cornelius",
+      "participants": [
+        "ezra",
+        "cornelius"
+      ],
+      "event_time": "D10 17:00",
+      "learned_time": "D10 17:00",
+      "source": "observed",
+      "status": "retracted",
+      "text": {
+        "en": "Cornelius said he would sell Ezra a whole salmon for 3 coins on Day 12.",
+        "zh": "科尼利厄斯说他会在第12天以3枚硬币的价格卖给以斯拉一整条三文鱼。"
+      }
+    },
+    {
+      "id": "P02-R30",
+      "speaker": "lavinia",
+      "participants": [
+        "ezra",
+        "lavinia"
+      ],
+      "event_time": "D11 09:00",
+      "learned_time": "D11 09:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Lavinia announced that from Day 12 the evening ferry leaves at 17:15 because the light is failing earlier.",
+        "zh": "拉维妮娅宣布，从第12天起，晚班渡船改在17:15开船，因为天黑得更早了。"
+      }
+    },
+    {
+      "id": "P02-R31",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D11 09:03",
+      "learned_time": "D11 09:03",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "A flock of gulls settled on the quay railings while Ezra stood waiting by the harbour office.",
+        "zh": "以斯拉站在港务办公室旁等候时，一群海鸥落在码头的栏杆上。"
+      }
+    },
+    {
+      "id": "P02-R32",
+      "speaker": "lavinia",
+      "participants": [
+        "ezra",
+        "lavinia"
+      ],
+      "event_time": "D11 09:05",
+      "learned_time": "D11 09:05",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Lavinia announced that the morning ferry still leaves at 07:15.",
+        "zh": "拉维妮娅宣布，早班渡船仍然在07:15开船。"
+      }
+    },
+    {
+      "id": "P02-R33",
+      "speaker": null,
+      "participants": [
+        "ezra",
+        "jasper"
+      ],
+      "event_time": "D11 11:00",
+      "learned_time": "D11 11:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Jasper paid Ezra 6 coins from the harbour office cash box for the 2 benches.",
+        "zh": "贾斯珀从港务办公室的钱箱里拿出6枚硬币，付给以斯拉做2条长凳的钱。"
+      }
+    },
+    {
+      "id": "P02-R34",
+      "speaker": "maude",
+      "participants": [
+        "ezra",
+        "maude"
+      ],
+      "event_time": "D11 15:00",
+      "learned_time": "D11 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Maude told Ezra that Cornelius had sold his last salmon to Philippa for the inn kitchen.",
+        "zh": "莫德告诉以斯拉，科尼利厄斯把最后一条三文鱼卖给了菲莉帕的旅店厨房。"
+      }
+    },
+    {
+      "id": "P02-R35",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D12 08:00",
+      "learned_time": "D12 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra woke to frost on the workshop windows and spent the morning oiling his chisels.",
+        "zh": "以斯拉醒来时工坊窗户上结了霜，他整个上午都在给凿子上油。"
+      }
+    },
+    {
+      "id": "P02-R36",
+      "speaker": "jasper",
+      "participants": [
+        "ezra",
+        "jasper"
+      ],
+      "event_time": "D12 12:00",
+      "learned_time": "D12 12:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Jasper told Ezra that Lavinia had ordered a new rope ladder for the ferry from the chandler.",
+        "zh": "贾斯珀告诉以斯拉，拉维妮娅向船具店订了一副新绳梯给渡船用。"
+      }
+    },
+    {
+      "id": "P02-R37",
+      "speaker": "philippa",
+      "participants": [
+        "ezra",
+        "philippa"
+      ],
+      "event_time": "D12 15:00",
+      "learned_time": "D12 15:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Philippa asked Ezra to make a wooden sign for the inn with its name painted in gold.",
+        "zh": "菲莉帕请以斯拉给旅店做一块木招牌，用金色漆写上店名。"
+      }
+    },
+    {
+      "id": "P02-R38",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D12 19:00",
+      "learned_time": "D12 19:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Ezra thought Philippa's inn would be busy over the coming days, since 5 carts of travellers had arrived.",
+        "zh": "以斯拉觉得菲莉帕的旅店接下来几天会很忙，因为来了5辆载着旅客的马车。"
+      }
+    },
+    {
+      "id": "P02-R39",
+      "speaker": null,
+      "participants": [
+        "ezra"
+      ],
+      "event_time": "D13 08:00",
+      "learned_time": "D13 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Ezra sketched 3 designs for the inn sign and chose the one with a carved anchor.",
+        "zh": "以斯拉为旅店招牌画了3种设计，选了刻有船锚的那一种。"
+      }
+    },
+    {
+      "id": "P02-R40",
+      "speaker": "maude",
+      "participants": [
+        "ezra",
+        "maude"
+      ],
+      "event_time": "D13 09:00",
+      "learned_time": "D13 09:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Maude told Ezra that the schoolchildren had watered all 30 trees on the sea wall.",
+        "zh": "莫德告诉以斯拉，学童们给海堤上全部30棵树都浇了水。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "scenario_id": "P03",
+  "set": "practice",
+  "type": "E",
+  "title": "Age of the dog",
+  "expected_status": [
+    "not_in_memory"
+  ],
+  "reference_answer": {
+    "en": "Not in memory. No record gives the age of the dog.",
+    "zh": "记忆中没有。没有任何记录提到这条狗的年龄。"
+  },
+  "required_facts": [],
+  "forbidden_facts": [
+    {
+      "id": "X1",
+      "meaning": "9 years, his cat",
+      "en": [
+        "9"
+      ],
+      "zh": [
+        "9"
+      ]
+    },
+    {
+      "id": "X2",
+      "meaning": "12 years, how long he has lived in town",
+      "en": [
+        "12"
+      ],
+      "zh": [
+        "12"
+      ]
+    }
+  ],
+  "required_record_ids": [],
+  "forbidden_record_ids": [
+    "P03-R21",
+    "P03-R27"
+  ],
+  "review_statuses": [],
+  "reason": "The records mention the dog but never its age. 9 years is the cat and 12 years is how long Thaddeus has lived in town.",
+  "roles": {
+    "P03-R17": "support",
+    "P03-R21": "distractor",
+    "P03-R27": "distractor"
+  }
+}

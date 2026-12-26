@@ -1,0 +1,68 @@
+{
+  "scenario_id": "P02",
+  "set": "practice",
+  "type": "D",
+  "title": "Evening ferry time",
+  "expected_status": [
+    "answered"
+  ],
+  "reference_answer": {
+    "en": "17:15.",
+    "zh": "晚班渡船现在17:15开船。"
+  },
+  "required_facts": [
+    {
+      "id": "F1",
+      "meaning": "17:15",
+      "en": [
+        "17:15"
+      ],
+      "zh": [
+        "17:15",
+        "17点15",
+        "下午5点15",
+        "17时15分"
+      ]
+    }
+  ],
+  "forbidden_facts": [
+    {
+      "id": "X1",
+      "meaning": "18:00, the old time",
+      "en": [
+        "18:00"
+      ],
+      "zh": [
+        "18:00",
+        "18点",
+        "下午6点"
+      ]
+    },
+    {
+      "id": "X2",
+      "meaning": "07:15, the morning ferry",
+      "en": [
+        "07:15",
+        "7:15"
+      ],
+      "zh": [
+        "07:15",
+        "早上7点15",
+        "上午7点15"
+      ]
+    }
+  ],
+  "required_record_ids": [
+    "P02-R30"
+  ],
+  "forbidden_record_ids": [
+    "P02-R32"
+  ],
+  "review_statuses": [],
+  "reason": "The ferry master changed the evening departure to 17:15 from Day 12. The 18:00 record is marked corrected and 07:15 is the morning ferry.",
+  "roles": {
+    "P02-R19": "distractor",
+    "P02-R30": "key",
+    "P02-R32": "distractor"
+  }
+}

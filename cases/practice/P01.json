@@ -1,0 +1,666 @@
+{
+  "scenario_id": "P01",
+  "set": "practice",
+  "now": "D8 18:00",
+  "owner": "hattie",
+  "people": {
+    "hattie": {
+      "en": "Hattie",
+      "zh": "哈蒂"
+    },
+    "mungo": {
+      "en": "Mungo",
+      "zh": "芒戈"
+    },
+    "clementine": {
+      "en": "Clementine",
+      "zh": "克莱门汀"
+    },
+    "barnaby": {
+      "en": "Barnaby",
+      "zh": "巴纳比"
+    },
+    "rosalind": {
+      "en": "Rosalind",
+      "zh": "罗莎琳"
+    },
+    "wilbur": {
+      "en": "Wilbur",
+      "zh": "威尔伯"
+    }
+  },
+  "question": {
+    "en": "Who lent Hattie the wheelbarrow?",
+    "zh": "是谁把手推车借给哈蒂的？"
+  },
+  "records": [
+    {
+      "id": "P01-R01",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D1 07:30",
+      "learned_time": "D1 07:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie watered the bean rows at her allotment plot before breakfast and noticed the first pods forming.",
+        "zh": "哈蒂早饭前在她的社区菜园地块给豆子浇水，发现第一批豆荚正在长出来。"
+      }
+    },
+    {
+      "id": "P01-R02",
+      "speaker": "wilbur",
+      "participants": [
+        "hattie",
+        "wilbur"
+      ],
+      "event_time": "D1 10:00",
+      "learned_time": "D1 10:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Wilbur the postman told Hattie that the seed shop on Mill Lane would close early on Day 3 for a stocktake.",
+        "zh": "邮递员威尔伯告诉哈蒂，磨坊巷的种子店第3天会因盘点提早关门。"
+      }
+    },
+    {
+      "id": "P01-R03",
+      "speaker": "clementine",
+      "participants": [
+        "hattie",
+        "clementine"
+      ],
+      "event_time": "D1 15:00",
+      "learned_time": "D1 15:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Clementine asked Hattie for 6 sunflower seedlings for the window boxes outside her flower stall.",
+        "zh": "克莱门汀向哈蒂要了6株向日葵幼苗，用来种在她花摊外的窗台花箱里。"
+      }
+    },
+    {
+      "id": "P01-R04",
+      "speaker": "wilbur",
+      "participants": [
+        "hattie",
+        "wilbur"
+      ],
+      "event_time": "D1 18:30",
+      "learned_time": "D1 18:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Wilbur asked Hattie to keep an eye on his grey cat while he visited his sister on Day 2.",
+        "zh": "威尔伯请哈蒂在他第2天去看望姐姐时，帮忙照看他的灰猫。"
+      }
+    },
+    {
+      "id": "P01-R05",
+      "speaker": null,
+      "participants": [
+        "hattie",
+        "barnaby"
+      ],
+      "event_time": "D2 08:00",
+      "learned_time": "D2 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie saw Barnaby mending the gate at the allotments with new hinges and a tin of green paint.",
+        "zh": "哈蒂看见巴纳比在社区菜园用新铰链和一罐绿漆修理大门。"
+      }
+    },
+    {
+      "id": "P01-R06",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D2 11:00",
+      "learned_time": "D2 11:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Hattie guessed that slugs had eaten her lettuce, since the leaves were full of ragged holes.",
+        "zh": "哈蒂猜是鼻涕虫吃了她的生菜，因为叶子上全是参差不齐的洞。"
+      }
+    },
+    {
+      "id": "P01-R07",
+      "speaker": "rosalind",
+      "participants": [
+        "hattie",
+        "rosalind"
+      ],
+      "event_time": "D2 14:00",
+      "learned_time": "D2 14:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Rosalind told Hattie that the village hall would host a produce show on Day 10, with a prize for the heaviest marrow.",
+        "zh": "罗莎琳告诉哈蒂，村礼堂将在第10天举办农产品展，最重的西葫芦可以得奖。"
+      }
+    },
+    {
+      "id": "P01-R08",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D2 16:30",
+      "learned_time": "D2 16:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie fed Wilbur's grey cat 2 times and found it asleep on his porch on both visits.",
+        "zh": "哈蒂喂了威尔伯的灰猫2次，两次去都发现它睡在他家门廊上。"
+      }
+    },
+    {
+      "id": "P01-R09",
+      "speaker": "mungo",
+      "participants": [
+        "hattie",
+        "mungo"
+      ],
+      "event_time": "D2 18:00",
+      "learned_time": "D2 18:00",
+      "source": "observed",
+      "status": "corrected",
+      "text": {
+        "en": "Mungo said he would fix the leaking roof of Hattie's garden shed on Day 4.",
+        "zh": "芒戈说他会在第4天修好哈蒂花园棚屋漏水的屋顶。"
+      }
+    },
+    {
+      "id": "P01-R10",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D3 09:00",
+      "learned_time": "D3 09:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie bought 2 packets of carrot seed and a ball of garden twine at the seed shop on Mill Lane.",
+        "zh": "哈蒂在磨坊巷的种子店买了2包胡萝卜种子和一团园艺麻绳。"
+      }
+    },
+    {
+      "id": "P01-R11",
+      "speaker": "mungo",
+      "participants": [
+        "hattie",
+        "mungo"
+      ],
+      "event_time": "D3 13:00",
+      "learned_time": "D3 13:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Mungo told Hattie he would fix her shed roof on Day 5 instead of Day 4, because he had to finish a fence for Barnaby first.",
+        "zh": "芒戈告诉哈蒂，他得先给巴纳比修完篱笆，所以改在第5天而不是第4天修她的棚屋屋顶。"
+      }
+    },
+    {
+      "id": "P01-R12",
+      "speaker": "clementine",
+      "participants": [
+        "hattie",
+        "clementine"
+      ],
+      "event_time": "D3 16:00",
+      "learned_time": "D3 16:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Clementine told Hattie that a fox had been seen near the henhouse behind the allotments.",
+        "zh": "克莱门汀告诉哈蒂，有人在社区菜园后面的鸡舍附近看见了一只狐狸。"
+      }
+    },
+    {
+      "id": "P01-R13",
+      "speaker": "clementine",
+      "participants": [
+        "hattie",
+        "clementine"
+      ],
+      "event_time": "D3 19:00",
+      "learned_time": "D3 19:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Clementine said she would sell flowers at the produce show and asked Hattie to keep a corner of their table free.",
+        "zh": "克莱门汀说她会在农产品展上卖花，请哈蒂在她们的桌子上给她留一个角落。"
+      }
+    },
+    {
+      "id": "P01-R14",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D4 07:00",
+      "learned_time": "D4 07:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Heavy rain fell over the town from early morning, so Hattie stayed indoors sorting her seed tins.",
+        "zh": "镇上从清晨开始下大雨，哈蒂便待在屋里整理她的种子罐。"
+      }
+    },
+    {
+      "id": "P01-R15",
+      "speaker": "wilbur",
+      "participants": [
+        "hattie",
+        "wilbur"
+      ],
+      "event_time": "D4 12:00",
+      "learned_time": "D4 12:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Wilbur told Hattie that the river had risen and the footpath by the old mill was under water.",
+        "zh": "威尔伯告诉哈蒂，河水涨了，老磨坊旁的步道被水淹了。"
+      }
+    },
+    {
+      "id": "P01-R16",
+      "speaker": "rosalind",
+      "participants": [
+        "hattie",
+        "rosalind"
+      ],
+      "event_time": "D4 15:00",
+      "learned_time": "D4 15:00",
+      "source": "observed",
+      "status": "retracted",
+      "text": {
+        "en": "Rosalind said she would enter her apple pie in the produce show at the village hall.",
+        "zh": "罗莎琳说她会拿她的苹果派去参加村礼堂的农产品展。"
+      }
+    },
+    {
+      "id": "P01-R17",
+      "speaker": "barnaby",
+      "participants": [
+        "hattie",
+        "barnaby"
+      ],
+      "event_time": "D4 18:00",
+      "learned_time": "D4 18:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Barnaby complained to Hattie that the rain had washed the soil off his potato ridges at the allotments.",
+        "zh": "巴纳比向哈蒂抱怨，雨水把他在社区菜园的土豆垄上的土冲走了。"
+      }
+    },
+    {
+      "id": "P01-R18",
+      "speaker": null,
+      "participants": [
+        "hattie",
+        "mungo"
+      ],
+      "event_time": "D5 08:30",
+      "learned_time": "D5 08:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Mungo climbed onto Hattie's shed and replaced 4 broken roof tiles, finishing before noon.",
+        "zh": "芒戈爬上哈蒂的棚屋，换了4块破损的屋瓦，中午前就完工了。"
+      }
+    },
+    {
+      "id": "P01-R19",
+      "speaker": "wilbur",
+      "participants": [
+        "hattie",
+        "wilbur"
+      ],
+      "event_time": "D5 09:30",
+      "learned_time": "D5 09:30",
+      "source": "reported",
+      "status": "retracted",
+      "text": {
+        "en": "Wilbur told Hattie that the seed shop on Mill Lane was closing for good at the end of the season.",
+        "zh": "威尔伯告诉哈蒂，磨坊巷的种子店到季末就要永久关门了。"
+      }
+    },
+    {
+      "id": "P01-R20",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D5 11:00",
+      "learned_time": "D5 11:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Hattie suspected that Barnaby had planted his potatoes too close together, judging by how crowded his rows looked.",
+        "zh": "哈蒂看巴纳比的几行土豆显得很挤，猜想他种得太密了。"
+      }
+    },
+    {
+      "id": "P01-R21",
+      "speaker": null,
+      "participants": [
+        "hattie",
+        "clementine"
+      ],
+      "event_time": "D5 14:00",
+      "learned_time": "D5 14:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Clementine paid Hattie 3 coins for the sunflower seedlings and gave her a bunch of sweet peas as thanks.",
+        "zh": "克莱门汀为那些向日葵幼苗付给哈蒂3枚硬币，还送了她一束香豌豆表示感谢。"
+      }
+    },
+    {
+      "id": "P01-R22",
+      "speaker": "barnaby",
+      "participants": [
+        "hattie",
+        "barnaby"
+      ],
+      "event_time": "D5 17:00",
+      "learned_time": "D5 17:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Barnaby told Hattie that the allotment committee would meet on Day 9 to decide who gets the empty plot by the gate.",
+        "zh": "巴纳比告诉哈蒂，社区菜园委员会将在第9天开会，决定大门边那块空地分给谁。"
+      }
+    },
+    {
+      "id": "P01-R23",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D5 19:00",
+      "learned_time": "D5 19:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie turned the compost heap at the back of her plot and found it was ready to spread on the beds.",
+        "zh": "哈蒂翻了翻她地块后面的堆肥堆，发现已经可以撒到菜畦上了。"
+      }
+    },
+    {
+      "id": "P01-R24",
+      "speaker": "mungo",
+      "participants": [
+        "hattie",
+        "mungo"
+      ],
+      "event_time": "D6 08:00",
+      "learned_time": "D6 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Mungo lent Hattie his wheelbarrow for the day so she could move compost.",
+        "zh": "芒戈把他的手推车借给哈蒂用一天，好让她搬运堆肥。"
+      }
+    },
+    {
+      "id": "P01-R25",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D6 10:00",
+      "learned_time": "D6 10:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie spread compost over 3 of her vegetable beds and dug it in around the young leeks.",
+        "zh": "哈蒂在她的3块菜畦上铺了堆肥，并在小韭葱周围翻进土里。"
+      }
+    },
+    {
+      "id": "P01-R26",
+      "speaker": null,
+      "participants": [
+        "hattie",
+        "clementine"
+      ],
+      "event_time": "D6 12:00",
+      "learned_time": "D6 12:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie lent her own spade to Clementine, who would keep it for the afternoon.",
+        "zh": "哈蒂把她自己的铁锹借给克莱门汀，克莱门汀会用一个下午。"
+      }
+    },
+    {
+      "id": "P01-R27",
+      "speaker": "wilbur",
+      "participants": [
+        "hattie",
+        "wilbur"
+      ],
+      "event_time": "D6 15:00",
+      "learned_time": "D6 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Wilbur told Hattie that a parcel of tulip bulbs addressed to her was waiting at the post office.",
+        "zh": "威尔伯告诉哈蒂，有一包寄给她的郁金香花球正在邮局等她去取。"
+      }
+    },
+    {
+      "id": "P01-R28",
+      "speaker": "rosalind",
+      "participants": [
+        "hattie",
+        "rosalind"
+      ],
+      "event_time": "D6 17:30",
+      "learned_time": "D6 17:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Rosalind told Hattie she was no longer entering the produce show, because her oven had broken.",
+        "zh": "罗莎琳告诉哈蒂，她不参加农产品展了，因为她的烤炉坏了。"
+      }
+    },
+    {
+      "id": "P01-R29",
+      "speaker": null,
+      "participants": [
+        "hattie",
+        "mungo"
+      ],
+      "event_time": "D6 19:00",
+      "learned_time": "D6 19:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie and Mungo shared a pot of tea on her porch and talked about the coming frost.",
+        "zh": "哈蒂和芒戈在她的门廊上喝了一壶茶，聊起即将到来的霜冻。"
+      }
+    },
+    {
+      "id": "P01-R30",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D7 08:00",
+      "learned_time": "D7 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie collected the parcel of tulip bulbs from the post office and counted 40 bulbs inside.",
+        "zh": "哈蒂从邮局取回那包郁金香花球，数了数里面有40个。"
+      }
+    },
+    {
+      "id": "P01-R31",
+      "speaker": "mungo",
+      "participants": [
+        "hattie",
+        "mungo"
+      ],
+      "event_time": "D7 10:00",
+      "learned_time": "D7 10:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Mungo told Hattie that Barnaby owns the big wheelbarrow kept at the allotments.",
+        "zh": "芒戈告诉哈蒂，放在社区菜园的那辆大手推车是巴纳比的。"
+      }
+    },
+    {
+      "id": "P01-R32",
+      "speaker": "barnaby",
+      "participants": [
+        "hattie",
+        "barnaby"
+      ],
+      "event_time": "D7 11:30",
+      "learned_time": "D7 11:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Barnaby asked Hattie whether she wanted the empty plot by the gate, and she said she would think about it.",
+        "zh": "巴纳比问哈蒂想不想要大门边那块空地，她说会考虑一下。"
+      }
+    },
+    {
+      "id": "P01-R33",
+      "speaker": "clementine",
+      "participants": [
+        "hattie",
+        "clementine"
+      ],
+      "event_time": "D7 14:00",
+      "learned_time": "D7 14:00",
+      "source": "reported",
+      "status": "corrected",
+      "text": {
+        "en": "Clementine told Hattie that the fox had taken 2 of Barnaby's hens from the henhouse.",
+        "zh": "克莱门汀告诉哈蒂，狐狸从鸡舍里叼走了巴纳比的2只母鸡。"
+      }
+    },
+    {
+      "id": "P01-R34",
+      "speaker": "barnaby",
+      "participants": [
+        "hattie",
+        "barnaby"
+      ],
+      "event_time": "D7 16:00",
+      "learned_time": "D7 16:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Barnaby told Hattie that the fox had taken only 1 of his hens, not 2 as Clementine had said.",
+        "zh": "巴纳比告诉哈蒂，狐狸只叼走了他的1只母鸡，而不是克莱门汀说的2只。"
+      }
+    },
+    {
+      "id": "P01-R35",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D7 18:00",
+      "learned_time": "D7 18:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie wrote a list of vegetables to show at the village hall: 3 onions, 5 carrots and her biggest marrow.",
+        "zh": "哈蒂列了一张要在村礼堂展出的蔬菜清单：3个洋葱、5根胡萝卜和她最大的西葫芦。"
+      }
+    },
+    {
+      "id": "P01-R36",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D8 07:30",
+      "learned_time": "D8 07:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Hattie planted 20 of the tulip bulbs along the path to her front door.",
+        "zh": "哈蒂沿着通往前门的小路种下了20个郁金香花球。"
+      }
+    },
+    {
+      "id": "P01-R37",
+      "speaker": "mungo",
+      "participants": [
+        "hattie",
+        "mungo"
+      ],
+      "event_time": "D8 10:00",
+      "learned_time": "D8 10:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Mungo asked Hattie for a jar of her plum jam in return for mending the shed roof.",
+        "zh": "芒戈向哈蒂要一罐她做的李子酱，作为修棚屋屋顶的回报。"
+      }
+    },
+    {
+      "id": "P01-R38",
+      "speaker": null,
+      "participants": [
+        "hattie"
+      ],
+      "event_time": "D8 13:00",
+      "learned_time": "D8 13:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Hattie thought the weather would turn cold soon, because the swallows had gathered on the wires above the lane.",
+        "zh": "哈蒂觉得天气快要转冷了，因为燕子都聚集在小巷上方的电线上。"
+      }
+    },
+    {
+      "id": "P01-R39",
+      "speaker": "rosalind",
+      "participants": [
+        "hattie",
+        "rosalind"
+      ],
+      "event_time": "D8 15:00",
+      "learned_time": "D8 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Rosalind told Hattie that Wilbur had won a ribbon for his onions at a show in the next valley.",
+        "zh": "罗莎琳告诉哈蒂，威尔伯种的洋葱在隔壁山谷的展会上得了一条奖带。"
+      }
+    },
+    {
+      "id": "P01-R40",
+      "speaker": "clementine",
+      "participants": [
+        "hattie",
+        "clementine"
+      ],
+      "event_time": "D8 16:30",
+      "learned_time": "D8 16:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Clementine asked Hattie to help her choose ribbons for the flower bunches she would sell at the produce show.",
+        "zh": "克莱门汀请哈蒂帮她挑选要在农产品展上卖的花束所用的丝带。"
+      }
+    }
+  ]
+}

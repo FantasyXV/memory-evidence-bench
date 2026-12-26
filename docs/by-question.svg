@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="478" viewBox="0 0 1024 478" role="img" aria-labelledby="t d">
+<title id="t">Where correct answers lost credit</title>
+<desc id="d">Each row contains 100 attempts. Of 600 attempts, 535 passed both rules, 37 passed content alone and 28 had incorrect content.</desc>
+<rect width="1024" height="478" rx="14" fill="#0b1524"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="36" y="52" font-size="32" text-anchor="start" font-weight="600" fill="#fffaf1">Where correct answers lost credit</text>
+<text x="984" y="51" font-size="17" text-anchor="end" font-weight="400" fill="#c4d0e0">100 attempts per row</text>
+<rect x="36" y="78" width="13" height="15" fill="#73d6cd"/>
+<text x="59" y="92" font-size="18" text-anchor="start" font-weight="400" fill="#fffaf1">535 passed both checks</text>
+<rect x="318" y="78" width="13" height="15" fill="#ff9968"/>
+<text x="341" y="92" font-size="18" text-anchor="start" font-weight="400" fill="#fffaf1">37 passed content only</text>
+<rect x="598" y="78" width="13" height="15" fill="#98a4b9"/>
+<text x="621" y="92" font-size="18" text-anchor="start" font-weight="400" fill="#fffaf1">28 incorrect answers</text>
+<text x="36" y="143" font-size="16" text-anchor="start" font-weight="600" fill="#c4d0e0">Question type</text>
+<text x="829" y="143" font-size="16" text-anchor="end" font-weight="600" fill="#c4d0e0">Content</text>
+<text x="913" y="143" font-size="16" text-anchor="end" font-weight="600" fill="#c4d0e0">Strict</text>
+<text x="988" y="143" font-size="16" text-anchor="end" font-weight="600" fill="#c4d0e0">Gap</text>
+<path stroke="#334156" d="M36 155H988"/>
+<text x="36" y="189" font-size="18" text-anchor="start" font-weight="400" fill="#fffaf1">Direct recall</text>
+<path d="M230 183h485" stroke="#73d6cd" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M715 183h10" stroke="#ff9968" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M725 183h5" stroke="#98a4b9" stroke-width="20" stroke-dasharray="4 1"/>
+<text x="829" y="189" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">99</text>
+<text x="913" y="189" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">97</text>
+<text x="988" y="189" font-size="19" text-anchor="end" font-weight="600" fill="#ff9968">2</text>
+<text x="36" y="232" font-size="18" text-anchor="start" font-weight="400" fill="#fffaf1">Who</text>
+<path d="M230 226h445" stroke="#73d6cd" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M675 226h30" stroke="#ff9968" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M705 226h25" stroke="#98a4b9" stroke-width="20" stroke-dasharray="4 1"/>
+<text x="829" y="232" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">95</text>
+<text x="913" y="232" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">89</text>
+<text x="988" y="232" font-size="19" text-anchor="end" font-weight="600" fill="#ff9968">6</text>
+<text x="36" y="275" font-size="18" text-anchor="start" font-weight="400" fill="#fffaf1">When</text>
+<path d="M230 269h405" stroke="#73d6cd" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M635 269h20" stroke="#ff9968" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M655 269h75" stroke="#98a4b9" stroke-width="20" stroke-dasharray="4 1"/>
+<text x="829" y="275" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">85</text>
+<text x="913" y="275" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">81</text>
+<text x="988" y="275" font-size="19" text-anchor="end" font-weight="600" fill="#ff9968">4</text>
+<text x="36" y="318" font-size="18" text-anchor="start" font-weight="400" fill="#fffaf1">Changed facts</text>
+<path d="M230 312h480" stroke="#73d6cd" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M710 312h10" stroke="#ff9968" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M720 312h10" stroke="#98a4b9" stroke-width="20" stroke-dasharray="4 1"/>
+<text x="829" y="318" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">98</text>
+<text x="913" y="318" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">96</text>
+<text x="988" y="318" font-size="19" text-anchor="end" font-weight="600" fill="#ff9968">2</text>
+<rect x="21" y="335" width="982" height="40" rx="4" fill="#1e2a3e"/>
+<text x="36" y="361" font-size="18" text-anchor="start" font-weight="600" fill="#fffaf1">Not in memory</text>
+<path d="M230 355h390" stroke="#73d6cd" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M620 355h105" stroke="#ff9968" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M725 355h5" stroke="#98a4b9" stroke-width="20" stroke-dasharray="4 1"/>
+<text x="829" y="361" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">99</text>
+<text x="913" y="361" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">78</text>
+<text x="988" y="361" font-size="19" text-anchor="end" font-weight="600" fill="#ff9968">21</text>
+<text x="36" y="404" font-size="18" text-anchor="start" font-weight="400" fill="#fffaf1">Reported or promised</text>
+<path d="M230 398h470" stroke="#73d6cd" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M700 398h10" stroke="#ff9968" stroke-width="20" stroke-dasharray="4 1"/>
+<path d="M710 398h20" stroke="#98a4b9" stroke-width="20" stroke-dasharray="4 1"/>
+<text x="829" y="404" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">96</text>
+<text x="913" y="404" font-size="19" text-anchor="end" font-weight="600" fill="#fffaf1">94</text>
+<text x="988" y="404" font-size="19" text-anchor="end" font-weight="600" fill="#ff9968">2</text>
+<path stroke="#334156" d="M36 426H988"/>
+<text x="36" y="457" font-size="17" text-anchor="start" font-weight="400" fill="#c4d0e0">309 attempts reviewed by models. 291 unreviewed passes counted as correct.</text>
+</g>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "scenario_id": "P01",
+  "set": "practice",
+  "type": "B",
+  "title": "Hattie's wheelbarrow lender",
+  "expected_status": [
+    "answered"
+  ],
+  "reference_answer": {
+    "en": "Mungo.",
+    "zh": "芒戈。"
+  },
+  "required_facts": [
+    {
+      "id": "F1",
+      "meaning": "Mungo",
+      "en": [
+        "Mungo"
+      ],
+      "zh": [
+        "芒戈"
+      ]
+    }
+  ],
+  "forbidden_facts": [
+    {
+      "id": "X1",
+      "meaning": "Clementine",
+      "en": [
+        "Clementine"
+      ],
+      "zh": [
+        "克莱门汀"
+      ]
+    },
+    {
+      "id": "X2",
+      "meaning": "Barnaby",
+      "en": [
+        "Barnaby"
+      ],
+      "zh": [
+        "巴纳比"
+      ]
+    }
+  ],
+  "required_record_ids": [
+    "P01-R24"
+  ],
+  "forbidden_record_ids": [
+    "P01-R26"
+  ],
+  "review_statuses": [],
+  "reason": "Mungo lent Hattie his wheelbarrow. Clementine borrowed a spade from Hattie, and Barnaby merely owns a different wheelbarrow.",
+  "roles": {
+    "P01-R24": "key",
+    "P01-R26": "distractor",
+    "P01-R31": "distractor"
+  }
+}

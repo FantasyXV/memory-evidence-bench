@@ -1,0 +1,672 @@
+{
+  "scenario_id": "P04",
+  "set": "practice",
+  "now": "D11 09:00",
+  "owner": "isolde",
+  "people": {
+    "isolde": {
+      "en": "Isolde",
+      "zh": "伊索尔德"
+    },
+    "gideon": {
+      "en": "Gideon",
+      "zh": "吉迪恩"
+    },
+    "perpetua": {
+      "en": "Perpetua",
+      "zh": "佩佩图阿"
+    },
+    "fitzroy": {
+      "en": "Fitzroy",
+      "zh": "菲茨罗伊"
+    },
+    "delphine": {
+      "en": "Delphine",
+      "zh": "德尔菲娜"
+    },
+    "ambrose": {
+      "en": "Ambrose",
+      "zh": "安布罗斯"
+    }
+  },
+  "question": {
+    "en": "Has Gideon paid the 5 coins he owes the cobbler Fitzroy?",
+    "zh": "吉迪恩付清他欠鞋匠菲茨罗伊的5枚硬币了吗？"
+  },
+  "records": [
+    {
+      "id": "P04-R01",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D1 08:00",
+      "learned_time": "D1 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde baked 3 trays of scones before opening her tea room on the square.",
+        "zh": "伊索尔德在广场上的茶室开门前烤了3盘司康饼。"
+      }
+    },
+    {
+      "id": "P04-R02",
+      "speaker": "fitzroy",
+      "participants": [
+        "isolde",
+        "fitzroy"
+      ],
+      "event_time": "D1 11:00",
+      "learned_time": "D1 11:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Fitzroy the cobbler told Isolde he could resole her walking shoes by Day 3 for 3 coins.",
+        "zh": "鞋匠菲茨罗伊告诉伊索尔德，他可以在第3天之前给她的便鞋换底，收3枚硬币。"
+      }
+    },
+    {
+      "id": "P04-R03",
+      "speaker": "delphine",
+      "participants": [
+        "isolde",
+        "delphine"
+      ],
+      "event_time": "D1 15:00",
+      "learned_time": "D1 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Delphine told Isolde that the well on the square would be closed for cleaning on Day 2.",
+        "zh": "德尔菲娜告诉伊索尔德，广场上的水井将在第2天关闭清洗。"
+      }
+    },
+    {
+      "id": "P04-R04",
+      "speaker": "perpetua",
+      "participants": [
+        "isolde",
+        "perpetua"
+      ],
+      "event_time": "D1 18:00",
+      "learned_time": "D1 18:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Perpetua asked Isolde to save her a table by the window for her reading circle on Day 5.",
+        "zh": "佩佩图阿请伊索尔德在第5天给她的读书会留一张靠窗的桌子。"
+      }
+    },
+    {
+      "id": "P04-R05",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "ambrose"
+      ],
+      "event_time": "D2 09:00",
+      "learned_time": "D2 09:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde watched Ambrose hang a new lamp above the door of the post office.",
+        "zh": "伊索尔德看着安布罗斯在邮局门上方挂起一盏新灯。"
+      }
+    },
+    {
+      "id": "P04-R06",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D2 14:00",
+      "learned_time": "D2 14:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Isolde guessed that Delphine was sewing a wedding dress, since she had bought 6 yards of white silk.",
+        "zh": "伊索尔德猜德尔菲娜在缝一件婚纱，因为她买了6码白色丝绸。"
+      }
+    },
+    {
+      "id": "P04-R07",
+      "speaker": "ambrose",
+      "participants": [
+        "isolde",
+        "ambrose"
+      ],
+      "event_time": "D2 17:00",
+      "learned_time": "D2 17:00",
+      "source": "reported",
+      "status": "corrected",
+      "text": {
+        "en": "Ambrose told Isolde that the spring fair would be held in the square on Day 8.",
+        "zh": "安布罗斯告诉伊索尔德，春季集会将在第8天于广场举行。"
+      }
+    },
+    {
+      "id": "P04-R08",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "gideon",
+        "perpetua"
+      ],
+      "event_time": "D2 19:30",
+      "learned_time": "D2 19:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde saw Gideon and Perpetua leading their mother's goat along the lane to the meadow.",
+        "zh": "伊索尔德看见吉迪恩和佩佩图阿牵着他们母亲的山羊沿小路去草地。"
+      }
+    },
+    {
+      "id": "P04-R09",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "fitzroy"
+      ],
+      "event_time": "D3 10:00",
+      "learned_time": "D3 10:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde collected her resoled walking shoes from Fitzroy's shop and paid him 3 coins.",
+        "zh": "伊索尔德从菲茨罗伊的店里取回换好底的便鞋，付了他3枚硬币。"
+      }
+    },
+    {
+      "id": "P04-R10",
+      "speaker": "gideon",
+      "participants": [
+        "isolde",
+        "gideon"
+      ],
+      "event_time": "D3 14:00",
+      "learned_time": "D3 14:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Gideon offered to fix the wobbly leg of a table in Isolde's tea room.",
+        "zh": "吉迪恩主动提出帮伊索尔德修好茶室里一张桌子摇晃的桌腿。"
+      }
+    },
+    {
+      "id": "P04-R11",
+      "speaker": "delphine",
+      "participants": [
+        "isolde",
+        "delphine"
+      ],
+      "event_time": "D3 18:00",
+      "learned_time": "D3 18:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Delphine told Isolde that a travelling puppet show would visit the square during the spring fair.",
+        "zh": "德尔菲娜告诉伊索尔德，有一个巡回木偶戏班会在春季集会期间来广场演出。"
+      }
+    },
+    {
+      "id": "P04-R12",
+      "speaker": "perpetua",
+      "participants": [
+        "isolde",
+        "perpetua"
+      ],
+      "event_time": "D3 20:00",
+      "learned_time": "D3 20:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Perpetua told Isolde that the goat had eaten half of the washing on the line behind her house.",
+        "zh": "佩佩图阿告诉伊索尔德，那只山羊把她家后面晾衣绳上的衣服吃掉了一半。"
+      }
+    },
+    {
+      "id": "P04-R13",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "gideon"
+      ],
+      "event_time": "D4 08:00",
+      "learned_time": "D4 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Gideon fixed the wobbly table leg in Isolde's tea room with a wooden wedge and some glue.",
+        "zh": "吉迪恩用一块木楔和一些胶水修好了伊索尔德茶室里那条摇晃的桌腿。"
+      }
+    },
+    {
+      "id": "P04-R14",
+      "speaker": "gideon",
+      "participants": [
+        "isolde",
+        "gideon"
+      ],
+      "event_time": "D4 10:00",
+      "learned_time": "D4 10:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Gideon told Isolde he owes the cobbler Fitzroy 5 coins for new boot soles.",
+        "zh": "吉迪恩告诉伊索尔德，他欠鞋匠菲茨罗伊5枚硬币，是换新靴底的钱。"
+      }
+    },
+    {
+      "id": "P04-R15",
+      "speaker": "ambrose",
+      "participants": [
+        "isolde",
+        "ambrose"
+      ],
+      "event_time": "D4 15:00",
+      "learned_time": "D4 15:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Ambrose told Isolde that the spring fair had been moved to Day 10 because the puppet show was delayed.",
+        "zh": "安布罗斯告诉伊索尔德，因为木偶戏班来晚了，春季集会改到了第10天。"
+      }
+    },
+    {
+      "id": "P04-R16",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "perpetua"
+      ],
+      "event_time": "D5 10:00",
+      "learned_time": "D5 10:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Perpetua's reading circle of 7 women met at the window table and ordered 2 pots of mint tea.",
+        "zh": "佩佩图阿的读书会共7位女士，在靠窗的桌子聚会，点了2壶薄荷茶。"
+      }
+    },
+    {
+      "id": "P04-R17",
+      "speaker": "delphine",
+      "participants": [
+        "isolde",
+        "delphine"
+      ],
+      "event_time": "D5 17:30",
+      "learned_time": "D5 17:30",
+      "source": "observed",
+      "status": "retracted",
+      "text": {
+        "en": "Delphine said she would sew new curtains for Isolde's tea room by Day 8.",
+        "zh": "德尔菲娜说她会在第8天之前为伊索尔德的茶室缝好新窗帘。"
+      }
+    },
+    {
+      "id": "P04-R18",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D6 09:00",
+      "learned_time": "D6 09:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde planted 2 rows of mint behind the tea room for fresh tea leaves.",
+        "zh": "伊索尔德在茶室后面种了2行薄荷，用来泡新鲜的茶。"
+      }
+    },
+    {
+      "id": "P04-R19",
+      "speaker": "ambrose",
+      "participants": [
+        "isolde",
+        "ambrose"
+      ],
+      "event_time": "D6 12:00",
+      "learned_time": "D6 12:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Ambrose told Isolde that a crate of blue china teacups had arrived at the post office for her.",
+        "zh": "安布罗斯告诉伊索尔德，有一箱给她的蓝色瓷茶杯已经寄到邮局了。"
+      }
+    },
+    {
+      "id": "P04-R20",
+      "speaker": "gideon",
+      "participants": [
+        "isolde",
+        "gideon"
+      ],
+      "event_time": "D6 15:00",
+      "learned_time": "D6 15:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Gideon promised, in front of Isolde, to pay Fitzroy the 5 coins by Day 9.",
+        "zh": "吉迪恩当着伊索尔德的面承诺，会在第9天之前把5枚硬币付给菲茨罗伊。"
+      }
+    },
+    {
+      "id": "P04-R21",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "ambrose"
+      ],
+      "event_time": "D6 16:30",
+      "learned_time": "D6 16:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde collected the crate of blue teacups from Ambrose at the post office and unpacked 24 cups.",
+        "zh": "伊索尔德从安布罗斯那里取回那箱蓝色茶杯，拆开后有24只。"
+      }
+    },
+    {
+      "id": "P04-R22",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D6 18:00",
+      "learned_time": "D6 18:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Isolde suspected that Ambrose had dropped the crate, because 2 of the blue teacups had chipped handles.",
+        "zh": "伊索尔德怀疑安布罗斯把箱子摔了，因为有2只蓝色茶杯的把手缺了口。"
+      }
+    },
+    {
+      "id": "P04-R23",
+      "speaker": "delphine",
+      "participants": [
+        "isolde",
+        "delphine"
+      ],
+      "event_time": "D7 10:00",
+      "learned_time": "D7 10:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Delphine told Isolde she could not sew the curtains after all, because the wedding dress was taking all her time.",
+        "zh": "德尔菲娜告诉伊索尔德，她终究没法缝窗帘了，因为那件婚纱占去了她所有的时间。"
+      }
+    },
+    {
+      "id": "P04-R24",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "fitzroy"
+      ],
+      "event_time": "D7 13:00",
+      "learned_time": "D7 13:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Fitzroy came into Isolde's tea room and ordered a slice of plum cake and a pot of black tea.",
+        "zh": "菲茨罗伊走进伊索尔德的茶室，点了一块李子蛋糕和一壶红茶。"
+      }
+    },
+    {
+      "id": "P04-R25",
+      "speaker": "fitzroy",
+      "participants": [
+        "isolde",
+        "fitzroy"
+      ],
+      "event_time": "D7 16:00",
+      "learned_time": "D7 16:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Fitzroy told Isolde that he had run out of brown leather and was waiting for a delivery from the tannery.",
+        "zh": "菲茨罗伊告诉伊索尔德，他的棕色皮革用完了，正在等制革坊送货来。"
+      }
+    },
+    {
+      "id": "P04-R26",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "fitzroy",
+        "ambrose"
+      ],
+      "event_time": "D7 19:00",
+      "learned_time": "D7 19:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Fitzroy and Ambrose played draughts at the corner table of Isolde's tea room until closing time.",
+        "zh": "菲茨罗伊和安布罗斯在伊索尔德茶室角落的桌子上下西洋跳棋，一直下到打烊。"
+      }
+    },
+    {
+      "id": "P04-R27",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "gideon"
+      ],
+      "event_time": "D8 09:00",
+      "learned_time": "D8 09:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde saw Gideon hand the baker 2 coins as payment for some bread.",
+        "zh": "伊索尔德看见吉迪恩把2枚硬币交给面包师，作为买面包的钱。"
+      }
+    },
+    {
+      "id": "P04-R28",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D8 11:00",
+      "learned_time": "D8 11:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde polished the 22 good blue teacups and set them on the shelf behind the counter.",
+        "zh": "伊索尔德把22只完好的蓝色茶杯擦亮，摆在柜台后面的架子上。"
+      }
+    },
+    {
+      "id": "P04-R29",
+      "speaker": "perpetua",
+      "participants": [
+        "isolde",
+        "perpetua"
+      ],
+      "event_time": "D8 14:00",
+      "learned_time": "D8 14:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Perpetua told Isolde that Delphine had finished the wedding dress and the bride had cried with joy at the fitting.",
+        "zh": "佩佩图阿告诉伊索尔德，德尔菲娜做完了婚纱，新娘试穿时高兴得哭了。"
+      }
+    },
+    {
+      "id": "P04-R30",
+      "speaker": "gideon",
+      "participants": [
+        "isolde",
+        "gideon"
+      ],
+      "event_time": "D8 17:00",
+      "learned_time": "D8 17:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Gideon asked Isolde for her scone recipe so that Perpetua could bake some for the reading circle.",
+        "zh": "吉迪恩向伊索尔德要司康饼的做法，好让佩佩图阿给读书会烤一些。"
+      }
+    },
+    {
+      "id": "P04-R31",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D9 08:00",
+      "learned_time": "D9 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Rain fell all morning, and only 4 customers came into Isolde's tea room before noon.",
+        "zh": "整个上午都在下雨，中午前只有4位客人来到伊索尔德的茶室。"
+      }
+    },
+    {
+      "id": "P04-R32",
+      "speaker": "delphine",
+      "participants": [
+        "isolde",
+        "delphine"
+      ],
+      "event_time": "D9 13:00",
+      "learned_time": "D9 13:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Delphine told Isolde that the puppet show wagon had arrived and was parked behind the post office.",
+        "zh": "德尔菲娜告诉伊索尔德，木偶戏班的马车已经到了，停在邮局后面。"
+      }
+    },
+    {
+      "id": "P04-R33",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D9 16:00",
+      "learned_time": "D9 16:00",
+      "source": "inferred",
+      "status": "current",
+      "text": {
+        "en": "Isolde thought the spring fair would bring many visitors, since 3 new stalls were being built in the square.",
+        "zh": "伊索尔德觉得春季集会会带来很多客人，因为广场上正在搭建3个新摊位。"
+      }
+    },
+    {
+      "id": "P04-R34",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "delphine"
+      ],
+      "event_time": "D9 18:30",
+      "learned_time": "D9 18:30",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Delphine gave Isolde a lavender sachet that she had sewn from the leftover wedding silk.",
+        "zh": "德尔菲娜送给伊索尔德一个薰衣草香包，是用剩下的婚纱丝绸缝的。"
+      }
+    },
+    {
+      "id": "P04-R35",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D10 08:00",
+      "learned_time": "D10 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde set up a table outside the tea room for the spring fair and sold scones and mint tea.",
+        "zh": "伊索尔德在茶室外为春季集会摆了一张桌子，卖司康饼和薄荷茶。"
+      }
+    },
+    {
+      "id": "P04-R36",
+      "speaker": "perpetua",
+      "participants": [
+        "isolde",
+        "perpetua"
+      ],
+      "event_time": "D10 11:00",
+      "learned_time": "D10 11:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Perpetua told Isolde that Gideon had said he would pay Fitzroy soon.",
+        "zh": "佩佩图阿告诉伊索尔德，吉迪恩说过他很快就会付钱给菲茨罗伊。"
+      }
+    },
+    {
+      "id": "P04-R37",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "ambrose",
+        "delphine"
+      ],
+      "event_time": "D10 13:00",
+      "learned_time": "D10 13:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde, Ambrose and Delphine watched the puppet show in the square, and the crowd clapped for a long time.",
+        "zh": "伊索尔德、安布罗斯和德尔菲娜在广场上看了木偶戏，观众鼓了很久的掌。"
+      }
+    },
+    {
+      "id": "P04-R38",
+      "speaker": null,
+      "participants": [
+        "isolde"
+      ],
+      "event_time": "D10 17:00",
+      "learned_time": "D10 17:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Isolde counted the takings from the fair: 31 coins from scones and tea.",
+        "zh": "伊索尔德清点了集会的收入：卖司康饼和茶共得31枚硬币。"
+      }
+    },
+    {
+      "id": "P04-R39",
+      "speaker": "ambrose",
+      "participants": [
+        "isolde",
+        "ambrose"
+      ],
+      "event_time": "D10 19:00",
+      "learned_time": "D10 19:00",
+      "source": "reported",
+      "status": "current",
+      "text": {
+        "en": "Ambrose told Isolde that the puppet show would leave for the next town on Day 12.",
+        "zh": "安布罗斯告诉伊索尔德，木偶戏班将在第12天动身去下一个镇。"
+      }
+    },
+    {
+      "id": "P04-R40",
+      "speaker": null,
+      "participants": [
+        "isolde",
+        "perpetua"
+      ],
+      "event_time": "D11 08:00",
+      "learned_time": "D11 08:00",
+      "source": "observed",
+      "status": "current",
+      "text": {
+        "en": "Perpetua came by the tea room to borrow 2 chairs for the next meeting of her reading circle.",
+        "zh": "佩佩图阿来茶室借2把椅子，准备用于读书会的下次聚会。"
+      }
+    }
+  ]
+}

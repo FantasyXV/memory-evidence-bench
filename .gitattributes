@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Keep the eight frozen inputs byte-for-byte, including their original CRLF endings.
+cases/practice/*.json -text whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
+key/practice/*.json -text whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
