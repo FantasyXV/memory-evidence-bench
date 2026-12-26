@@ -6,7 +6,9 @@
 
 I tested five models on 30 fictional town histories. Each history appeared twice in English and twice in Simplified Chinese. Of 600 replies, **572 received credit for content and 535 passed every check**.
 
-![Six groups of 100 attempts each. Missing information produced the largest gap, with 99 content passes and 78 strict passes.](docs/by-question.svg)
+[![Six groups of 100 attempts each. Missing information produced the largest gap, with 99 content passes and 78 strict passes.](docs/by-question.svg)](https://fantasyxv.github.io/projects/memory-benchmark/?question=E#scores)
+
+[Inspect the 100 replies about missing information](https://fantasyxv.github.io/projects/memory-benchmark/?question=E#scores). Pick a question language or a model to see how many passed each rule. [Recount the results in Python](https://fantasyxv.github.io/code/?benchmark=1#benchmark).
 
 ## Change one record
 

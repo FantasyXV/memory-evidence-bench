@@ -6,7 +6,9 @@
 
 我讓五個模型閱讀 30 個虛構小鎮情境，每個情境分別用英文和簡體中文各問兩次。600 次回答中，**572 次內容獲判正確，535 次通過全部檢查**。
 
-![每類各 100 次。紀錄裡找不到答案的情境落差最大，內容正確 99 次，嚴格評分通過 78 次。](docs/by-question.svg)
+[![每類各 100 次。紀錄裡找不到答案的情境落差最大，內容正確 99 次，嚴格評分通過 78 次。](docs/by-question.svg)](https://fantasyxv.github.io/zh/projects/memory-benchmark/?question=E#scores)
+
+[查看資料不足時的 100 筆判定](https://fantasyxv.github.io/zh/projects/memory-benchmark/?question=E#scores)，再選提問語言或模型，比較兩種標準各通過幾筆。[用 Python 重算結果](https://fantasyxv.github.io/zh/code/?benchmark=1#benchmark)。
 
 ## 只換一筆引用
 
